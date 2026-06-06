@@ -1,0 +1,29 @@
+.file-uploader {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  margin-bottom: 20px;
+}
+
+.upload-button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 15px 30px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  display: inline-block;
+  transition: transform 0.2s;
+}
+
+.upload-button:hover {
+  transform: scale(1.05);
+}
+
+.upload-hint {
+  margin-top: 10px;
+  color: #666;
+  font-size: 14px;
+}

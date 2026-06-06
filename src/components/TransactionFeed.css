@@ -1,0 +1,149 @@
+.transaction-feed {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  height: 600px;
+  display: flex;
+  flex-direction: column;
+}
+
+.transaction-feed h2 {
+  color: #333;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.feed-container {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+.empty-feed {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #999;
+}
+
+.empty-feed p {
+  font-size: 18px;
+  margin: 0;
+}
+
+.empty-feed small {
+  margin-top: 10px;
+}
+
+.transaction-item {
+  background: #f8f9fa;
+  border-left: 4px solid #95a5a6;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  animation: slideIn 0.3s ease-out;
+}
+
+.transaction-item.fraud {
+  border-left-color: #e74c3c;
+  background: #fee;
+}
+
+.transaction-item.valid {
+  border-left-color: #27ae60;
+  background: #efe;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.txn-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.txn-id {
+  font-weight: bold;
+  color: #333;
+  font-size: 14px;
+}
+
+.txn-status {
+  padding: 3px 8px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.txn-status.fraud {
+  background: #e74c3c;
+  color: white;
+}
+
+.txn-status.valid {
+  background: #27ae60;
+  color: white;
+}
+
+.txn-details {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 5px;
+}
+
+.txn-flags {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.flag {
+  background: #fff3cd;
+  color: #856404;
+  padding: 3px 8px;
+  border-radius: 3px;
+  font-size: 11px;
+}
+
+.txn-time {
+  font-size: 11px;
+  color: #999;
+  margin-top: 8px;
+  text-align: right;
+}
+
+.feed-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.feed-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.feed-container::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 3px;
+}
+
+.feed-container::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
